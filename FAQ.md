@@ -7,7 +7,9 @@
 
 This will open a file browser at the directory used by The Countdowner for custom audio. You can add audio files and folders to this directory and the Countdowner will **automatically** add them to the available audio tracks for use.
 
-*We support these audio extensions:*
+*Be aware, The Countdowner does not automatically preserve the original files you move into this custom audio directory. We recommend that you **copy/paste** your audio files into this directory.*
+
+We support these audio extensions:
 - mp3
 - mpeg
 - opus
